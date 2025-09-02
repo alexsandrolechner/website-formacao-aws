@@ -10970,3 +10970,20 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 10px #ff69b4, 0 0 20px #ff69b4, 0 0 30px #c71585;
+  }
+  50% {
+    box-shadow: 0 0 20px #ff69b4, 0 0 30px #c71585, 0 0 40px #8a2be2;
+  }
+  100% {
+    box-shadow: 0 0 10px #ff69b4, 0 0 20px #ff69b4, 0 0 30px #c71585;
+  }
+}
+
+.img-profile {
+  animation: glowPulse 3s infinite;
+  border-radius: 50%;
+  border: 4px solid #ff69b4;
+}
